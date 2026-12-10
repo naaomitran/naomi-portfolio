@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500;1,9..144,600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" type="text/css" href="rally_projectstyles.css" />
+	<link rel="icon" href="saturn.png" type="image/icon type">
+	<title>Rally — Naomi Tran</title>
+</head>
+<body>
+
+	<div class="outer-container">
+		<header>
+			<nav class="table-contents">
+				<a class="back-btn" href="index.html#projects">
+					<ion-icon name="arrow-back-outline"></ion-icon> back home
+				</a>
+				<a class="nav-item active" href="#overview">overview</a>
+				<a class="nav-item" href="#users">users</a>
+				<a class="nav-item" href="#decisions">decisions</a>
+				<a class="nav-item" href="#product">product</a>
+				<a class="nav-item" href="#metrics">metrics</a>
+				<a class="nav-item" href="#risks">risks</a>
+				<a class="nav-item" href="#roadmap">roadmap</a>
+			</nav>
+		</header>
+
+		<section id="overview" class="hero-section">
+			<div class="ball" aria-hidden="true"></div>
+			<p class="eyebrow">AI product · vibe coded</p>
+			<h1 class="title">rally</h1>
+			<p class="team-line">from "what should we practice?" to a plan</p>
+			<p class="details">
+				Rally builds personalized pickleball drill plans for players and coaches. Choose how many
+				people are playing, what level, which shots to work on and how much time you have, and Gemini
+				generates the session.
+			</p>
+			<dl class="facts">
+				<div><dt>my role</dt><dd>product, design &amp; build</dd></div>
+				<div><dt>users</dt><dd>players and coaches</dd></div>
+				<div><dt>built with</dt><dd>Gemini + vibe coding</dd></div>
+			</dl>
+		</section>
+
+		<section id="users" class="band--lime">
+			<p class="eyebrow">who it's for</p>
+			<h2 class="subtitle">one question, two users</h2>
+			<div class="toggle" role="group" aria-label="Choose a user">
+				<button type="button" data-persona="player" aria-pressed="true">player</button>
+				<button type="button" data-persona="coach" aria-pressed="false">coach</button>
+			</div>
+			<div class="persona" id="persona-player">
+				<blockquote>"I want to drill, but I don't know what to do."</blockquote>
+				<p class="details">
+					<strong>Job to be done:</strong> when I have court time, give me a focused session for
+					the shots I want to improve, so I don't default to casual rallying.
+				</p>
+			</div>
+			<div class="persona" id="persona-coach" hidden>
+				<blockquote>"I need a plan that fits this group and this time slot."</blockquote>
+				<p class="details">
+					<strong>Job to be done:</strong> before a lesson, give me a starting plan for my number
+					of students, so I can spend my energy coaching.
+				</p>
+			</div>
+		</section>
+
+		<section id="decisions">
+			<p class="eyebrow">product thinking</p>
+			<h2 class="subtitle">key decisions and trade-offs</h2>
+			<div class="card-grid card-grid--three">
+				<article class="card">
+					<h3>four inputs</h3>
+					<p>People, level, shots and time are the constraints that shape a session.</p>
+					<p class="tradeoff">Trade-off: quicker setup, less personal detail.</p>
+				</article>
+				<article class="card">
+					<h3>generated plans</h3>
+					<p>Gemini can adapt to many combinations that a fixed drill list would need to cover by hand.</p>
+					<p class="tradeoff">Trade-off: more flexible, less predictable.</p>
+				</article>
+				<article class="card">
+					<h3>coaches included</h3>
+					<p>The same inputs work for a player's group or a coach's class.</p>
+					<p class="tradeoff">Trade-off: wider reach, two sets of needs to balance.</p>
+				</article>
+			</div>
+		</section>
+
+		<section id="product" class="band--court">
+			<p class="eyebrow">the product</p>
+			<h2 class="subtitle">how it works</h2>
+			<p class="team-line">without Rally</p>
+			<ol class="flow">
+				<li>wonder what to practice</li>
+				<li>search for drills</li>
+				<li>adapt to group and time</li>
+				<li>play</li>
+			</ol>
+			<p class="team-line">with Rally</p>
+			<ol class="flow flow--new">
+				<li>pick people, level, shots, time</li>
+				<li>get a plan</li>
+				<li>play</li>
+			</ol>
+			<div class="shots">
+				<figure>
+					<video controls playsinline preload="metadata" aria-label="Rally product walkthrough">
+						<source src="projects/rally/ScreenRecording_12-09-2026%2021-22-25_1.MP4" type="video/mp4">
+						Your browser doesn't support embedded video.
+					</video>
+					<figcaption>Rally product demo</figcaption>
+				</figure>
+			</div>
+		</section>
+
+		<section id="metrics" class="band--yellow">
+			<p class="eyebrow">how I'd measure it</p>
+			<h2 class="subtitle">success metrics</h2>
+			<p class="details">
+				<strong>North star:</strong> practice sessions completed using a Rally plan. A generated
+				plan only matters if someone takes it to the court.
+			</p>
+			<div class="card-grid card-grid--three">
+				<article class="card"><h3>activation</h3><p>Share of new visitors who generate their first plan.</p></article>
+				<article class="card"><h3>quality</h3><p>Share of plans rated useful after a session.</p></article>
+				<article class="card"><h3>retention</h3><p>Share of users who come back for another plan within two weeks.</p></article>
+			</div>
+		</section>
+
+		<section id="risks" class="band--pink">
+			<p class="eyebrow">what could go wrong</p>
+			<h2 class="subtitle">risks and how I'd test them</h2>
+			<div class="card-grid">
+				<article class="card">
+					<h3>plans that don't work on court</h3>
+					<p>Test: have a coach review a sample of plans for realistic drills and timing.</p>
+				</article>
+				<article class="card">
+					<h3>too generic to bring people back</h3>
+					<p>Test: watch players use a plan, then ask what they skipped or changed.</p>
+				</article>
+			</div>
+		</section>
+
+		<section id="roadmap">
+			<p class="eyebrow">where it goes next</p>
+			<h2 class="subtitle">roadmap</h2>
+			<div class="card-grid card-grid--two">
+				<article class="card">
+					<h3>now</h3>
+					<ul><li>test with players and coaches</li></ul>
+                    <ul><li>get feedback</li></ul>
+                    <br>
+                    <h3>next</h3>
+					<ul><li>saved plans</li><li>post-session ratings</li></ul>
+				</article>
+				<article class="card">
+					<h3>later</h3>
+					<ul>                                            
+                        <li>custom practice instruction feature: allow users to provide additional context and specific instructions to personalize their AI-generated practice plans.</li>
+                        <li>progress tracking by shot</li><li>coach tools for recurring classes</li></ul>
+				</article>
+			</div>
+		</section>
+	</div>
+
+	<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+	<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+	<script>
+		const links = [...document.querySelectorAll('.nav-item')];
+		function updateNav() {
+			const line = window.innerHeight * 0.3;
+			let current = links[0];
+			links.forEach(link => {
+				if (document.querySelector(link.hash).getBoundingClientRect().top <= line) current = link;
+			});
+			links.forEach(link => link.classList.toggle('active', link === current));
+		}
+		window.addEventListener('scroll', updateNav, { passive: true });
+
+		const buttons = document.querySelectorAll('[data-persona]');
+		buttons.forEach(button => button.addEventListener('click', () => {
+			buttons.forEach(b => {
+				const selected = b === button;
+				b.setAttribute('aria-pressed', selected);
+				document.getElementById('persona-' + b.dataset.persona).hidden = !selected;
+			});
+		}));
+
+		document.querySelectorAll('.shots img').forEach(img => {
+			const markMissing = () => img.closest('figure').classList.add('is-missing');
+			if (img.complete && !img.naturalWidth) markMissing();
+			else img.addEventListener('error', markMissing);
+		});
+
+		const observer = new IntersectionObserver(entries => {
+			entries.forEach(entry => {
+				if (entry.isIntersecting) {
+					entry.target.classList.add('reveal--visible');
+					observer.unobserve(entry.target);
+				}
+			});
+		}, { threshold: 0.15 });
+		document.querySelectorAll('.card, .flow, .shots figure').forEach(el => {
+			el.classList.add('reveal');
+			observer.observe(el);
+		});
+	</script>
+</body>
+</html>
